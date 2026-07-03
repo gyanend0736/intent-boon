@@ -24,7 +24,7 @@ It combines three AI capabilities in a single pipeline:
 
 | Capability | What it does |
 |---|---|
-| **Semantic AI** (Gemini 2.5 Flash) | Understands informal natural language and converts it into a structured JSON network policy |
+| **Semantic AI** (Gemini 2.5 Flash) | Understands natural language and converts it into a structured JSON network policy |
 | **Causal AI** (DoWhy GCM) | Asks *"would deploying this intent cause an SLA breach?"* using counterfactual P95 analysis — not just averages |
 | **SDN Enforcement** (ONOS + P4Runtime) | Installs the resolution as a P4 match-action table entry on bmv2 switches via P4Runtime gRPC |
 
