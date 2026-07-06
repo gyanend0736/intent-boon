@@ -1,19 +1,20 @@
 import json
 import os
 import socket
-import google.generativeai as genai
+import google.generativeai as genaiimport os
+from dotenv import load_dotenv
 
-# ---------------------------------------------------------------------------
-# API key — read from environment variable, never hardcoded in source
-# ---------------------------------------------------------------------------
-_api_key = os.environ.get("GEMINI_API_KEY", "Put your api key here")
-if not _api_key:
+
+load_dotenv()
+genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
+
+if not api_key:
     raise EnvironmentError(
         "GEMINI_API_KEY environment variable is not set. "
         "Run: export GEMINI_API_KEY='your-key-here'"
     )
 
-genai.configure(api_key=_api_key)
+genai.configure(api_key=api_key)
 _model = genai.GenerativeModel('gemini-2.5-flash')
 
 # ---------------------------------------------------------------------------
